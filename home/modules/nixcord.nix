@@ -11,6 +11,8 @@
       frameless = false;
 
       plugins = {
+        betterGifPicker.enable = true;
+        gifProviderSwitcher.enable = true;
         fakeNitro.enable = true;
         alwaysTrust.enable = true;
         crashHandler.enable = true;
@@ -19,7 +21,6 @@
         fakeProfileThemes.enable = true;
         fixCodeblockGap.enable = true;
         fixSpotifyEmbeds.enable = true;
-        fixYoutubeEmbeds.enable = true;
         messageLogger = {
           enable = true;
           ignoreBots = false;
