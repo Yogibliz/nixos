@@ -5,6 +5,7 @@ gh = "github:{path}"
 [all_follow]
 nixpkgs = "nixpkgs"
 home-manager = "home-manager"
+flake-parts = "flake-parts"
 
 [inputs.nixpkgs]
 url = "gh:NixOS/nixpkgs/nixpkgs-unstable"
