@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ lib, inputs, ... }:
 let
   pluginFiles = lib.filesystem.listFilesRecursive ./plugins;
 in

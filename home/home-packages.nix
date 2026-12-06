@@ -30,6 +30,7 @@
       ripgrep
       sops
       steam-run
+      tack
       texliveFull
       tree
       time

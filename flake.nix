@@ -12,63 +12,25 @@
     ];
   };
 
-  inputs = {
-    flake-parts.url = "github:hercules-ci/flake-parts";
-    import-tree.url = "github:vic/import-tree";
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
-    nixvim.url = "github:nix-community/nixvim";
-    umbriel.url = "github:noctalia-dev/umbriel";
-    luciole.url = "github:noctalia-dev/luciole";
-    wrapper-modules.url = "github:BirdeeHub/nix-wrapper-modules";
-
-    firefox-addons = {
-      url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    home-manager = {
-      url = "github:nix-community/home-manager/master";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    nixcord = {
-      url = "github:4evy/nixcord";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    millennium = {
-      url = "github:SteamClientHomebrew/Millennium/next?dir=packages/nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    skwd-wall = {
-      url = "github:liixini/skwd-wall/nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    sops-nix = {
-      url = "github:Mic92/sops-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    # Non Flake
-    samsung-fixes = {
-      url = "github:Andycodeman/samsung-galaxy-book-linux-fixes";
-      flake = false;
-    };
-  };
-
   outputs =
-    inputs@{ self, flake-parts, ... }:
+    { self, ... }@args:
+    let
+      inputs = (import ./.tack) { overrides = args.tackOverrides or { }; } // {
+        inherit self;
+      };
+    in
     inputs.flake-parts.lib.mkFlake { inherit inputs; } {
       imports = [ (inputs.import-tree ./modules) ];
-
       systems = [ "x86_64-linux" ];
 
-      perSystem = { pkgs, ... }: {
-        packages.icat = pkgs.callPackage ./packages/icat.nix { };
-        # packages.root = pkgs.callPackage ./packages/root.nix { };
-      };
+      perSystem =
+        { system, ... }:
+        let
+          pkgs = inputs.nixpkgs.legacyPackages.${system};
+        in
+        {
+          packages.icat = pkgs.callPackage ./packages/icat.nix { };
+        };
 
       flake =
         let

@@ -47,6 +47,10 @@
           match.app_id = "^steam_app_";
           default_output = "sunshine";
         }
+        {
+          match.app_id = "^dev\\.iris\\.streamterm$";
+          default_output = "sunshine";
+        }
       ];
 
       appearance = {

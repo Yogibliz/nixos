@@ -1,0 +1,56 @@
+[shorturls]
+gh = "github:{path}"
+
+# every input named nixpkgs / home-manager, at any depth, follows your pins
+[all_follow]
+nixpkgs = "nixpkgs"
+home-manager = "home-manager"
+
+[inputs.nixpkgs]
+url = "gh:NixOS/nixpkgs/nixpkgs-unstable"
+
+[inputs.home-manager]
+url = "gh:nix-community/home-manager/master"
+
+[inputs.flake-parts]
+url = "gh:hercules-ci/flake-parts"
+
+[inputs.import-tree]
+url = "gh:vic/import-tree"
+
+[inputs.wrapper-modules]
+url = "gh:BirdeeHub/nix-wrapper-modules"
+
+[inputs.nixvim]
+url = "gh:nix-community/nixvim"
+exclude_follow = ["nixpkgs"]
+
+[inputs.umbriel]
+url = "gh:noctalia-dev/umbriel"
+
+[inputs.luciole]
+url = "gh:noctalia-dev/luciole"
+
+[inputs.nixcord]
+url = "gh:4evy/nixcord"
+
+[inputs.millennium]
+url = "gh:SteamClientHomebrew/Millennium/next"
+dir = "packages/nix"
+
+[inputs.skwd-wall]
+url = "gh:liixini/skwd-wall/nix"
+
+[inputs.sops-nix]
+url = "gh:Mic92/sops-nix"
+
+[inputs.firefox-addons]
+url = "gitlab:rycee/nur-expressions"
+dir = "pkgs/firefox-addons"
+
+# non-flake
+[inputs.samsung-fixes]
+url = "gh:Andycodeman/samsung-galaxy-book-linux-fixes"
+type = "fetch"
+group = "laptop"
+frozen = "4bfa8991ae322f0a3328136d7a3776b1bea260be"

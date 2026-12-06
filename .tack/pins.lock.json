@@ -1,0 +1,147 @@
+{
+  "$declared": {
+    "firefox-addons": "gitlab:rycee/nur-expressions",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "home-manager": "github:nix-community/home-manager/master",
+    "import-tree": "github:vic/import-tree",
+    "luciole": "github:noctalia-dev/luciole",
+    "millennium": "github:SteamClientHomebrew/Millennium/next",
+    "nixcord": "github:4evy/nixcord",
+    "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable",
+    "nixvim": "github:nix-community/nixvim",
+    "samsung-fixes": "github:Andycodeman/samsung-galaxy-book-linux-fixes",
+    "skwd-wall": "github:liixini/skwd-wall/nix",
+    "sops-nix": "github:Mic92/sops-nix",
+    "umbriel": "github:noctalia-dev/umbriel",
+    "wrapper-modules": "github:BirdeeHub/nix-wrapper-modules"
+  },
+  "firefox-addons": {
+    "type": "gitlab",
+    "owner": "rycee",
+    "repo": "nur-expressions",
+    "rev": "03b44cde4cd8fdccd0615a23c99c81c5d2662256",
+    "narHash": "sha256-ulVMBAQJjP2NoA54Q1GDulzwll+NbAUl3lKQRnLWytk=",
+    "lastModified": 1796529807
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "lastModified": 1796169493,
+    "public": true
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+    "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+    "lastModified": 1796531898,
+    "public": true
+  },
+  "import-tree": {
+    "type": "github",
+    "owner": "vic",
+    "repo": "import-tree",
+    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+    "lastModified": 1788467110,
+    "public": true
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "5593ad92ec640aa6f525b9c0d4f06f4dc4841254",
+    "narHash": "sha256-Xx9zmc7v7OM7NUNRue/phQVjM4VfqAtGofsM/kFmi5c=",
+    "lastModified": 1796551261,
+    "public": true
+  },
+  "millennium": {
+    "type": "github",
+    "owner": "SteamClientHomebrew",
+    "repo": "Millennium",
+    "rev": "0d820030cb13c80ab46d3472b432f36e19065e2e",
+    "narHash": "sha256-tEd6gVG3w1flLGxfoZj8kEzqzXtf8HK6lVkJ3xlGkhA=",
+    "lastModified": 1796263107,
+    "public": true
+  },
+  "nixcord": {
+    "type": "github",
+    "owner": "4evy",
+    "repo": "nixcord",
+    "rev": "719fd5eff0e70d7bfea50c0a3ff96ac261836876",
+    "narHash": "sha256-toeUF0C7vyUt2aANPzf2nGePHS/e3INl1nVVXjU8llI=",
+    "lastModified": 1796522273,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
+    "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
+    "lastModified": 1796122893,
+    "public": true
+  },
+  "nixvim": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "nixvim",
+    "rev": "070b345db450ac19f7da2c2782c4af59740d5872",
+    "narHash": "sha256-TqEYVphr9p7RNjDvKvQvd3O+Us1c2eGW1eFLfx7zp/0=",
+    "lastModified": 1796442931,
+    "public": true
+  },
+  "samsung-fixes": {
+    "type": "github",
+    "owner": "Andycodeman",
+    "repo": "samsung-galaxy-book-linux-fixes",
+    "rev": "4bfa8991ae322f0a3328136d7a3776b1bea260be",
+    "narHash": "sha256-0m5NuHbToKdpj6gnjhPYaTA8sKFPJUbS7kMQV1tM174=",
+    "lastModified": 1796495937,
+    "archive": {
+      "hash": "sha256-H4eW0PdETTIUX8/Qoe4LQW25yNk2a7kQPz6JLAP/3Fs=",
+      "outHash": "sha256-YMp8dQQn3nHroFg6UMmyvoPa68kxooXeSak/EAx1MpI="
+    },
+    "public": true
+  },
+  "skwd-wall": {
+    "type": "github",
+    "owner": "liixini",
+    "repo": "skwd-wall",
+    "rev": "3f80b1922aa6674065970dc6b78fc948960e84d5",
+    "narHash": "sha256-iXWuCKOidcaAEg6sbnJRGrNfEPjNkcDYmoiW+YJZ74g=",
+    "lastModified": 1792102657,
+    "public": true
+  },
+  "sops-nix": {
+    "type": "github",
+    "owner": "Mic92",
+    "repo": "sops-nix",
+    "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+    "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+    "lastModified": 1796303628,
+    "public": true
+  },
+  "umbriel": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "umbriel",
+    "rev": "723cb552d967d75effbb3cee6fc32052b3e752d4",
+    "narHash": "sha256-Myd5G71ZMwkh/ZNTdn59qzcf4DVolaodgOcXV2kGx/U=",
+    "lastModified": 1796551627,
+    "public": true
+  },
+  "wrapper-modules": {
+    "type": "github",
+    "owner": "BirdeeHub",
+    "repo": "nix-wrapper-modules",
+    "rev": "acb68df0aab906f1200454e76e7ee0d2447d071a",
+    "narHash": "sha256-rRhyS2CChFzN92stuexJ88aUs2oYT/7KVMqiwCQHZqM=",
+    "lastModified": 1796515603,
+    "public": true
+  }
+}

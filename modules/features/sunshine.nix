@@ -9,6 +9,21 @@
     }:
     let
       # Direct port of the script from the Umbriel docs
+      warpToStream = pkgs.writeShellScript "warp-to-stream" ''
+        export PATH=${lib.makeBinPath [ pkgs.jq ]}:$PATH
+        i=0
+        while [ "$i" -lt 150 ]; do
+          id="$(umbriel windows --json |
+            jq -r --arg out "sunshine:" 'first(.[] | select(.workspace | startswith($out)) | .id) // empty')"
+          if [ -n "$id" ]; then
+            umbriel msg window-focus-warp "$id"
+            exit 0
+          fi
+          umbriel outputs --json | jq -e 'any(.name == "sunshine")' >/dev/null 2>&1 || exit 0
+          sleep 0.2
+          i=$((i + 1))
+        done
+      '';
       umbrielOutput = pkgs.writeShellScript "umbriel-output" ''
         export PATH=${lib.makeBinPath [ pkgs.jq ]}:$PATH
         set -eu
@@ -69,8 +84,25 @@
 
         applications.apps = [
           {
+            name = "Desktop";
+            detached = [
+              "ghostty --class=dev.iris.streamterm"
+              "${warpToStream}"
+            ];
+            prep-cmd = [
+              {
+                "do" = "";
+                "undo" = "pkill -f dev.iris.streamterm || true";
+              }
+            ];
+            image-path = "desktop.png";
+          }
+          {
             name = "Steam Big Picture";
-            detached = [ "steam steam://open/bigpicture" ];
+            detached = [
+              "steam steam://open/bigpicture"
+              "${warpToStream}"
+            ];
             prep-cmd = [
               {
                 "do" = "";

@@ -90,6 +90,7 @@
           };
           lock-and-suspend = {
             action = "lock_and_suspend";
+            command = ''sh -c '${pkgs.wireplumber}/bin/wpctl status | sed -n "/Streams:/,\$p" | grep -q "\[active\]" || noctalia msg lock-and-suspend'';
             enabled = true;
             timeout = 300.0;
           };
