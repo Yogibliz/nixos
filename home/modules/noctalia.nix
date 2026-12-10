@@ -12,10 +12,33 @@
     settings = {
       # ----- Widget Settings -----
       widget = {
+        clock = {
+          format = "%~a, %~b %y %H:%M";
+        };
+
         media = {
           title_scroll = "always";
           max_length = 450;
           hide_when_idle = true;
+        };
+
+        network = {
+          show_label = false;
+        };
+
+        protonvpn = {
+          type = "riversyx/noctaproton-vpn:bar";
+        };
+
+        workspaces = {
+          style = "focus_hint";
+          show_icons = false;
+          show_labels = true;
+          change_color_on_hover = false;
+        };
+
+        weather = {
+          show_condition = false;
         };
 
         tray = {
@@ -30,7 +53,7 @@
       control_center = {
         sidebar = "full";
         sidebar_section = "full";
-        width = 1200;
+        width = 1000;
       };
 
       # ----- Dock -----
@@ -40,6 +63,7 @@
         show_dots = true;
         show_instance_count = false;
         smart_auto_hide = true;
+        background_opacity = 0.6;
         pinned = [
           "firefox" # "zen-twilight"
           "dev.noctalia.luciole"
@@ -47,6 +71,11 @@
           "SONE"
           "vesktop"
         ];
+      };
+
+      # ----- Accessibility -----
+      accessibility = {
+        font_scale = 1.1;
       };
 
       # ----- Notification -----
@@ -104,9 +133,10 @@
         settings_window_translucent = true;
         screen_time_enabled = true;
         polkit_agent = true;
+        font_family = "Rubik";
         launcher = {
           layout = "full";
-          width = "800";
+          width = 800;
           search_position = "top";
           default_view = "pinned";
           categories = false;
@@ -116,7 +146,6 @@
           track_usage = false;
           pinned = [
             "firefox"
-            # "zen-twilight"
             "dev.noctalia.luciole"
             "com.mitchellh.ghostty"
             "SONE"
@@ -135,9 +164,6 @@
           copy_to_clipboard = true;
           freeze_screen = true;
         };
-        greeter_sync = {
-          auto_sync = false;
-        };
         panel = {
           transparency_mode = "glass";
         };
@@ -147,7 +173,8 @@
       bar.main = {
         position = "top";
         thickness = 48;
-        background_opacity = 0.8;
+        capsule_thickness = 0.67;
+        background_opacity = 0.6;
         margin_ends = 360;
 
         # ----- Monitor overrides -----
@@ -166,26 +193,44 @@
         # ----- Capsule Group(s) -----
         capsule_group = [
           {
-            id = "";
-            members = [ ];
+            id = "g1";
+            opacity = 0.6;
+            members = [
+              "caffeine"
+              "brightness"
+              "battery"
+            ];
             enabled = true;
+          }
+          {
+            id = "g2";
+            opacity = 0.6;
+            members = [
+              "sysmon"
+              "weather"
+              "spacer"
+              "workspaces"
+              "spacer"
+              "volume"
+              "bluetooth"
+              "network"
+              "protonvpn"
+            ];
           }
         ];
 
         # ----- Bar Widgets -----
         start = [
-          "workspaces"
+          "group:g1"
         ];
-        center = [ "clock" ];
+        center = [
+          "group:g2"
+        ];
         end = [
-          "media"
           "tray"
+          "spacer"
+          "clock"
           "notifications"
-          "bluetooth"
-          "volume"
-          "brightness"
-          "battery"
-          "session"
         ];
       };
 
@@ -217,18 +262,12 @@
       # ----- Plugin Settings -----
       plugins = {
         enabled = [
-          "tmelik/system-monitor"
           "nilsonlinux/rss-notifier"
+          "riversyx/noctaproton-vpn"
         ];
       };
 
       plugin_settings = {
-        "tmelik/system-monitor" = {
-          show_download = false;
-          show_upload = false;
-          disk_display_mode = "used";
-        };
-
         "nilsonlinux/rss-notifier" = {
           refresh_minutes = 1;
           feeds = [

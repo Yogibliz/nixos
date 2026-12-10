@@ -27,6 +27,7 @@
       mesa-demos
       mmv
       proton-pass-cli
+      proton-vpn-cli
       ripgrep
       sops
       steam-run
@@ -48,12 +49,9 @@
       parted
       pwvucontrol
       sone
-<<<<<<< HEAD
-      stoat-desktop
-=======
       thunderbird
       vscode
->>>>>>> 8a67d54 (thunderbird)
+      thunderbird
       qbittorrent
       zathura
 
