@@ -1,6 +1,6 @@
 { ... }:
 let
-  browser = "firefox"; # "zen-twilight";
+  browser = "firefox";
   terminal = "ghostty";
   explorer = "luciole";
   noctalia = "noctalia msg";

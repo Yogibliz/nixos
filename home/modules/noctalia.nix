@@ -65,7 +65,7 @@
         smart_auto_hide = true;
         background_opacity = 0.6;
         pinned = [
-          "firefox" # "zen-twilight"
+          "firefox"
           "dev.noctalia.luciole"
           "com.mitchellh.ghostty"
           "SONE"
