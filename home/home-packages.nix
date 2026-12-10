@@ -48,7 +48,12 @@
       parted
       pwvucontrol
       sone
+<<<<<<< HEAD
       stoat-desktop
+=======
+      thunderbird
+      vscode
+>>>>>>> 8a67d54 (thunderbird)
       qbittorrent
       zathura
 
