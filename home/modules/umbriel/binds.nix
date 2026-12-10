@@ -27,10 +27,10 @@ in
       "Mod+Shift+WheelUp" = "window-move-or-output-left";
       "Mod+Shift+WheelDown" = "window-move-or-output-right";
       "Mod+MouseMiddle" = "overview-toggle";
-      "Mod+1" = "workspace-switch 1";
-      "Mod+2" = "workspace-switch 2";
-      "Mod+Shift+1" = "window-move-to-workspace 1";
-      "Mod+Shift+2" = "window-move-to-workspace 2";
+      "Mod+1" = "workspace-switch --index 1";
+      "Mod+2" = "workspace-switch --index 2";
+      "Mod+Shift+1" = "window-move-to-workspace --index 1";
+      "Mod+Shift+2" = "window-move-to-workspace --index 2";
 
       # ==============================[ Apps ]============================== #
       "Mod" = "spawn ${noctalia-panel} launcher";

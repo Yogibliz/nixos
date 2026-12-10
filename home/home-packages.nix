@@ -41,7 +41,6 @@
 
       # Desktop apps
       ghostty
-      google-chrome
       heroic
       inkscape
       moonlight-qt
@@ -50,7 +49,6 @@
       pwvucontrol
       sone
       stoat-desktop
-      vscode
       qbittorrent
       zathura
 
