@@ -13,7 +13,8 @@
       # ----- Widget Settings -----
       widget = {
         clock = {
-          format = "%~a, %~b %y %H:%M";
+          format = "%~a, %~b %Y | %H✦%M";
+          vertical_format = "%~a %~b %Y %H\n%M";
         };
 
         media = {
