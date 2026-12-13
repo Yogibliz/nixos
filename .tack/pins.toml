@@ -35,10 +35,6 @@ url = "gh:noctalia-dev/luciole"
 [inputs.nixcord]
 url = "gh:4evy/nixcord"
 
-[inputs.millennium]
-url = "gh:SteamClientHomebrew/Millennium/next"
-dir = "packages/nix"
-
 [inputs.skwd-wall]
 url = "gh:liixini/skwd-wall/nix"
 
