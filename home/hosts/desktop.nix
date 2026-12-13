@@ -15,9 +15,6 @@
       {
         index = 1;
         output = "DP-2";
-        layout = {
-          mode = "scrolling";
-        };
       }
     ];
 
