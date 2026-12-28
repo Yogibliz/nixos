@@ -70,7 +70,7 @@
           "dev.noctalia.luciole"
           "com.mitchellh.ghostty"
           "SONE"
-          "vesktop"
+          "com.discord.libdiscord"
         ];
       };
 
@@ -150,7 +150,7 @@
             "dev.noctalia.luciole"
             "com.mitchellh.ghostty"
             "SONE"
-            "vesktop"
+            "com.discord.libdiscord"
           ];
           providers = {
             session.global = true;

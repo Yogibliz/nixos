@@ -22,10 +22,12 @@
       fzf
       github-cli
       gnupg
+      gparted
       imv
       jq
       mesa-demos
       mmv
+      parted
       proton-pass-cli
       proton-vpn-cli
       ripgrep
@@ -41,16 +43,15 @@
       noctalia
 
       # Desktop apps
+      alsa-scarlett-gui
       ghostty
       heroic
       inkscape
+      lutris
       moonlight-qt
       osu-lazer-bin
-      parted
       pwvucontrol
       sone
-      thunderbird
-      vscode
       thunderbird
       qbittorrent
       zathura
@@ -73,12 +74,10 @@
       rust-analyzer
       pyright
       ruby-lsp
-      vscode-langservers-extracted
       typescript-language-server
 
       # Media
       ani-cli
-      ani-skip
       mpv
       mpvpaper
       ffmpeg
