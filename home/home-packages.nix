@@ -44,6 +44,7 @@
 
       # Desktop apps
       alsa-scarlett-gui
+      basicswap
       ghostty
       heroic
       inkscape
